@@ -1,0 +1,6 @@
+(1/2) Installing tzdata (2026f-r0)
+(2/2) Installing timezone-deps (20261219.200450)
+OK: 10.8 MiB in 25 packages
+(1/2) Purging timezone-deps (20261219.200450)
+(2/2) Purging tzdata (2026f-r0)
+OK: 10.4 MiB in 23 packages
