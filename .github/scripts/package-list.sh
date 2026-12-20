@@ -10,7 +10,7 @@ docker build -t "${IMAGE}" -f Dockerfile_alpine .
 
 mkdir mydata
 
-docker run --rm -v mydata:/mydata "${IMAGE}" sh -c 'apk info --installed > /mydata/packages.txt'
+docker run --rm -v mydata:/mydata "${IMAGE}" sh -c 'apk list --installed > /mydata/packages.txt'
 
 mv mydata/"${OUTPUT_FILE}" .
 rm -rf mydata
