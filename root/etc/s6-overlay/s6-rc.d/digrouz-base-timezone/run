@@ -2,7 +2,7 @@
 
 tz=${TZ:-"Europe/Brussels"}
 
-apk add --no-cache --virtual=timezone-deps tzdata
+apk add -q --no-cache --virtual=timezone-deps tzdata
 
 if [ -f /usr/share/zoneinfo/${tz} ]; then
   cp /usr/share/zoneinfo/${tz} /etc/localtime
@@ -11,4 +11,4 @@ else
   echo "[ERROR] wrong timezone provided, please check env TZ"
 fi
 
-apk del --no-cache --purge timezone-deps
+apk del -q --no-cache --purge timezone-deps
