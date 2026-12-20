@@ -3,7 +3,7 @@ alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout} (GPL-2.0-only) [insta
 alpine-keys-2.6-r0 x86_64 {alpine-keys} (MIT) [installed]
 alpine-release-3.25.1-r0 x86_64 {alpine-base} (MIT) [installed]
 apk-tools-3.0.13-r0 x86_64 {apk-tools} (GPL-2.0-only) [installed]
-base-deps-20261220.063208 noarch {base-deps} () [installed]
+base-deps-20261220.095029 noarch {base-deps} () [installed]
 busybox-1.38.0-r13 x86_64 {busybox} (GPL-2.0-only) [installed]
 busybox-binsh-1.38.0-r13 x86_64 {busybox} (GPL-2.0-only) [installed]
 ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates} (MPL-2.0 AND MIT) [installed]
