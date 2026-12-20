@@ -1,15 +1,9 @@
-(1/2) Installing tzdata (2026f-r0)
-(2/2) Installing timezone-deps (20261220.061218)
-OK: 10.8 MiB in 25 packages
-(1/2) Purging timezone-deps (20261220.061218)
-(2/2) Purging tzdata (2026f-r0)
-OK: 10.4 MiB in 23 packages
 alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout} (GPL-2.0-only) [installed]
 alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout} (GPL-2.0-only) [installed]
 alpine-keys-2.6-r0 x86_64 {alpine-keys} (MIT) [installed]
 alpine-release-3.25.1-r0 x86_64 {alpine-base} (MIT) [installed]
 apk-tools-3.0.13-r0 x86_64 {apk-tools} (GPL-2.0-only) [installed]
-base-deps-20261220.061216 noarch {base-deps} () [installed]
+base-deps-20261220.063208 noarch {base-deps} () [installed]
 busybox-1.38.0-r13 x86_64 {busybox} (GPL-2.0-only) [installed]
 busybox-binsh-1.38.0-r13 x86_64 {busybox} (GPL-2.0-only) [installed]
 ca-certificates-bundle-20261020-r0 x86_64 {ca-certificates} (MPL-2.0 AND MIT) [installed]
